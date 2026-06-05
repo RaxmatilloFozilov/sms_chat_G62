@@ -5,6 +5,6 @@ public class Main {
 
         AuthController authController = new AuthController();
         authController.authMenu();
-        System.out.println("Hello");
+
     }
 }
