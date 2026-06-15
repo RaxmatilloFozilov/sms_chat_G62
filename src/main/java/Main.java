@@ -6,5 +6,6 @@ public class Main {
         AuthController authController = new AuthController();
         authController.authMenu();
 
+
     }
 }
